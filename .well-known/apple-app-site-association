@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RMA5VL6J95.com.probazis.app"],
+        "components": [
+          {
+            "/": "/s*",
+            "comment": "ProBazis short specialist links"
+          },
+          {
+            "/": "/pomogator-web/*",
+            "comment": "ProBazis legacy specialist links"
+          }
+        ]
+      }
+    ]
+  }
+}

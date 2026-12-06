@@ -1,0 +1,4 @@
+# Принудительно публикуем папку .well-known для Universal Links (AASA) и App Links (assetlinks.json).
+# GitHub Pages с Jekyll по умолчанию игнорирует папки, начинающиеся с точки.
+include:
+  - ".well-known"

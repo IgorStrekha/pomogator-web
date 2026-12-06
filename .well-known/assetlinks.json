@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.probazis.app",
+      "sha256_cert_fingerprints": [
+        "C4:A7:F5:64:92:11:64:02:AA:DE:3E:34:18:BC:D0:D9:B6:3C:C5:3C:A8:33:04:8C:E4:F4:87:E0:44:2A:A1:DD",
+        "B5:12:9F:B7:DB:20:D8:9F:73:DC:66:BC:28:D6:F8:21:C3:F6:E1:7C:15:1B:4B:58:49:74:D1:7E:75:09:95:2C"
+      ]
+    }
+  }
+]
